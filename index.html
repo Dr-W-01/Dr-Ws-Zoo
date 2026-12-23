@@ -130,18 +130,12 @@
       color: #fff;
       text-decoration: underline;
     }
-    .loading {
-      text-align: center;
-      color: #ff0000;
-      font-size: 1rem;
-    }
   </style>
 </head>
 <body>
   <div id="root" class="container">
     <h1>Dr. W's Zoo of Functions</h1>
     <div class="blurb">Functions, like animals, come in many shapes and sizes with different exotic features. Here are some of the most basic functions with the different kinds of exotic features we will study in our class.</div>
-    <div class="loading">Loading... If graphs or LaTeX don't appear, use a local server (python -m http.server 8000) and check the console (right-click, Inspect, Console).</div>
     <div class="grid">
       <div class="graph-container">
         <div id="calculator-0" class="desmos-graph"></div>
@@ -290,7 +284,7 @@
     </div>
     <div class="footer">
       Dr. W on YouTube: <a href="https://www.youtube.com/@Dr.W.Mathematics">www.youtube.com/@Dr.W.Mathematics</a><br>
-      Join the Modern Math Academy: <a href="courses.modernmathacademy.com">courses.modernmathacademy.com</a>
+      Join the Modern Math Academy: <a href="https://courses.modernmathacademy.com">courses.modernmathacademy.com</a>
     </div>
   </div>
 
@@ -382,10 +376,6 @@
           top: 5,
         });
       });
-
-      // Remove loading message
-      const loading = document.querySelector('.loading');
-      if (loading) loading.style.display = 'none';
     } catch (error) {
       console.error('Error rendering page:', error);
     }
